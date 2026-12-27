@@ -1,0 +1,2 @@
+# dinar
+apllication dinar
